@@ -155,3 +155,10 @@ If you enjoyed contributing to this project or appreciate the concept, consider
 [coc]: /.github/CODE_OF_CONDUCT.md
 [profile]: https://github.com/TheGittyPerson
 [python-download]: https://www.python.org/downloads/
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-26
